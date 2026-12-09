@@ -1,8 +1,4 @@
-# AI-Connector Run Prototype
-
-## Team Members
-
-Joanna, Austin, Stephen, Hayden
+# AI-Connector Run
 
 ## Software Description
 
